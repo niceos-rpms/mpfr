@@ -1,0 +1,96 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:mpfr:mpfr:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "Requires": [
+      "gmp",
+      "mpfr = 4.2.2-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/mpfr@4.2.2-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "2b3085f93812e044e9ce965db3ed09fc442da95ab7766c8e10b0b06ce67cd28d",
+  "metadata_format": 2,
+  "package_dir": "mpfr",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/mpfr.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "mpfr-4.2.2.tar.xz",
+        "gost12": "201c1ee1983708bd2676f26be20db674a5905929a4c667da2b179a1d86f6ab41",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "mpfr-4.2.2.tar.xz",
+        "remote_url": "https://ftp.gnu.org/gnu/mpfr/mpfr-4.2.2.tar.xz",
+        "sha256": "b67ba0383ef7e8a8563734e2e889ef5ec3c3b898a01d00fa0a6869ad81c6ce01",
+        "size": 1505596,
+        "token": "https://ftp.gnu.org/gnu/mpfr/mpfr-4.2.2.tar.xz",
+        "wanted": "mpfr-4.2.2.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "4.2.2-1",
+    "gost12": "0967b459b361c470849abc4b35ff1e02c3291fd0649617f0f7b3359eb481020f",
+    "license": "LGPL-3.0-or-later",
+    "name_tag": "mpfr",
+    "preprocessed_sha256": "213fbb64c598cfb72370fe23fb2050a1492f5ff1769ed41e2490c6e2c17a9bea",
+    "release": "1",
+    "sha256": "c903107bd43449c0324c34545b9f4322cfcf83778a090a023d12c249235bda71",
+    "summary": "The MPFR Library for arbitrary precision arithmetic",
+    "url": "https://www.mpfr.org/",
+    "version": "4.2.2"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "ftp.gnu.org",
+      "www.mpfr.org"
+    ]
+  }
+}

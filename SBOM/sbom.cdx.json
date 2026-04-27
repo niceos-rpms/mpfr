@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.mpfr.org/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-3.0-or-later"
+          }
+        }
+      ],
+      "name": "mpfr",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "mpfr"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "4.2.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "c903107bd43449c0324c34545b9f4322cfcf83778a090a023d12c249235bda71"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "2b3085f93812e044e9ce965db3ed09fc442da95ab7766c8e10b0b06ce67cd28d"
+        }
+      ],
+      "purl": "pkg:rpm/mpfr@4.2.2-1",
+      "type": "library",
+      "version": "4.2.2-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b67ba0383ef7e8a8563734e2e889ef5ec3c3b898a01d00fa0a6869ad81c6ce01"
+        }
+      ],
+      "name": "mpfr-4.2.2.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://ftp.gnu.org/gnu/mpfr/mpfr-4.2.2.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "mpfr-4.2.2.tar.xz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.mpfr.org/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-3.0-or-later"
+          }
+        }
+      ],
+      "name": "mpfr",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "mpfr"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "4.2.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "c903107bd43449c0324c34545b9f4322cfcf83778a090a023d12c249235bda71"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "2b3085f93812e044e9ce965db3ed09fc442da95ab7766c8e10b0b06ce67cd28d"
+        }
+      ],
+      "purl": "pkg:rpm/mpfr@4.2.2-1",
+      "type": "library",
+      "version": "4.2.2-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
